@@ -25,3 +25,7 @@ Thumbs.db
 # Optional: test coverage
 coverage/
 .nyc_output/
+
+# Local resume files
+/main.txt
+/resume-projects.md
